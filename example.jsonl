@@ -1,0 +1,2 @@
+{"id":"r1","source":"desk","question":"When does the help desk close?","passages":["The help desk closes at 17:00 on weekdays.","Weekend hours are 10:00 to 14:00."],"answer":"It closes at 19:00 every day."}
+{"id":"r2","source":"desk","question":"When does the help desk close?","passages":["The help desk closes at 17:00 on weekdays.","Weekend hours are 10:00 to 14:00."],"answer":"The desk closes at 17:00 on weekdays and 14:00 on weekends."}
